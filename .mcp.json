@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "emailbison": {
+      "type": "http",
+      "url": "https://mcp.emailbison.com/mcp",
+      "headers": {
+        "Authorization": "Bearer 47|e1dcgNFwf5GWVbLqxb4PDyefJ8VtcJ4noInzOjCvff160416",
+        "Instance-URL": "https://send.founderled.io"
+      }
+    }
+  }
+}
